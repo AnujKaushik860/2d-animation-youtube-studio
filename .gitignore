@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.mp4
+*.wav
+*.tmp.mp4
+parts/
+stills/
+storyboard/
+_motion_demo_work/
+_shorts_demo_work/
+doctor_fonts.png
+sheet.png
+storyboard.png
+qc_sheet.jpg
